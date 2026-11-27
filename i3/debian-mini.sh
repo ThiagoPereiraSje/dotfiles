@@ -19,6 +19,14 @@ install_deps:
 	# remover dependências quebradas
 	sudo apt autoremove -y
 
+	# configurar o lxsession
+	sudo cp -f i3/lxsession/start-lxsession.sh /usr/local/bin/start-lxsession
+	sudo cp -f i3/lxsession/lxsession.desktop /usr/share/xsessions/lxsession.desktop
+
+	# permissões de execução do arquivo
+	sudo chmod +x /usr/local/bin/start-lxsession
+	sudo chmod +x /usr/share/xsessions/lxsession.desktop
+
 	# finalizar
 	echo "Instalação das dependências concluída com sucesso!"
 

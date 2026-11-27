@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=lxsession
+Comment=Default lxsession
+Exec=/usr/local/bin/start-lxsession
+Type=Application
+DesktopNames=lxsession
