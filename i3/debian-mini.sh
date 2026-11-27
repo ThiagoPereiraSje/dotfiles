@@ -10,7 +10,7 @@ install_deps:
 		polkitd lxpolkit udisks2 pkexec gvfs gvfs-backends x11-xserver-utils\
 		pipewire wireplumber bluetooth libspa-0.2-bluetooth blueman\
 		lxsession lxappearance lxrandr lxtask lxterminal pcmanfm\
-		network-manager bash-completion htop lightdm
+		network-manager bash-completion htop lightdm papirus-icon-theme
 	
 	# ativar o gerenciador de rede
 	sudo systemctl enable NetworkManager
