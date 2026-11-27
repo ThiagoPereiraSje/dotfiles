@@ -34,6 +34,16 @@ xprop | grep WM_CLASS
 
 # Para aplicar temas no terminal kitty
 kitty +kitten themes
+
+# Para gerenciar conexões pelo terminal
+
+# Opção 1
+nmtui
+
+# Opção 2
+nmcli device status
+nmcli connection show
+nmcli device wifi list
 ```
 
 ## Referências
