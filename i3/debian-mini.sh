@@ -3,10 +3,10 @@
 install: install_deps i3_install i3_config install_apps
 
 install_deps:
-	sudo apt -qqq update
+	sudo apt -qqq -o Dpkg::Progress-Fancy=1 update
 
 	# instalar dependências
-	sudo apt -qqq install -y --no-install-suggests\
+	sudo apt -qqq -o Dpkg::Progress-Fancy=1 install -y --no-install-recommends --no-install-suggests\
 		polkitd lxpolkit udisks2 pkexec gvfs gvfs-backends x11-xserver-utils\
 		pipewire wireplumber bluetooth libspa-0.2-bluetooth blueman\
 		lxsession lxappearance lxrandr lxtask lxterminal pcmanfm\
@@ -32,7 +32,7 @@ install_deps:
 
 
 i3_install:
-	sudo apt -qqq install -y --no-install-suggests\
+	sudo apt -qqq -o Dpkg::Progress-Fancy=1 install -y --no-install-recommends --no-install-suggests\
 		i3 i3blocks rofi picom feh jq maim slop
 	
 	# finalizar
@@ -83,11 +83,11 @@ i3_config:
 
 install_apps:
 	# brave
-	sudo apt -qqq install -y curl
+	sudo apt -qqq -o Dpkg::Progress-Fancy=1 install -y curl
 	sudo curl -fsSLo /usr/share/keyrings/brave-browser-archive-keyring.gpg https://brave-browser-apt-release.s3.brave.com/brave-browser-archive-keyring.gpg
 	sudo curl -fsSLo /etc/apt/sources.list.d/brave-browser-release.sources https://brave-browser-apt-release.s3.brave.com/brave-browser.sources
-	sudo apt -qqq update
-	sudo apt -qqq install -y brave-browser
+	sudo apt -qqq -o Dpkg::Progress-Fancy=1 update
+	sudo apt -qqq -o Dpkg::Progress-Fancy=1 install -y brave-browser
 
 	# code-server
 	curl -fsSL https://code-server.dev/install.sh | sh
