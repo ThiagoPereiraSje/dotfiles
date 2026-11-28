@@ -6,7 +6,7 @@ install_deps:
 	sudo apt update
 
 	# instalar dependências
-	sudo apt install -y\
+	sudo apt install -y --no-install-suggests\
 		polkitd lxpolkit udisks2 pkexec gvfs gvfs-backends x11-xserver-utils\
 		pipewire wireplumber bluetooth libspa-0.2-bluetooth blueman\
 		lxsession lxappearance lxrandr lxtask lxterminal pcmanfm\
@@ -32,7 +32,7 @@ install_deps:
 
 
 i3_install:
-	sudo apt install -y\
+	sudo apt install -y --no-install-suggests\
 		i3 i3blocks rofi picom feh jq maim slop
 	
 	# finalizar
