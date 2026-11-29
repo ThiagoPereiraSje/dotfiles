@@ -7,8 +7,8 @@ install_deps:
 
 	# instalar dependências
 	sudo apt install -y --no-install-recommends --no-install-suggests\
-		xorg polkitd lxpolkit udisks2 pkexec gvfs gvfs-backends x11-xserver-utils\
-		pipewire wireplumber bluetooth libspa-0.2-bluetooth blueman\
+		xorg polkitd lxpolkit udisks2 pkexec gvfs gvfs-backends x11-xserver-utils rtkit\
+		pipewire wireplumber pipewire-audio bluetooth libspa-0.2-bluetooth blueman\
 		lxsession lxappearance lxrandr lxtask lxterminal pcmanfm\
 		network-manager bash-completion htop lightdm papirus-icon-theme
 
