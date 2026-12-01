@@ -89,11 +89,8 @@ install_apps:
 	sudo apt update
 	sudo apt install -y brave-browser
 
-	# code-server
-	curl -fsSL https://code-server.dev/install.sh | sh
-
-	# habilitar code-server
-	# sudo systemctl enable --now code-server@$USER
+	# podman + distrobox + flatpak
+	sudo apt install -y podman distrobox flatpak
 
 	echo "Instalação das aplicações finalizada com sucesso!"
 
