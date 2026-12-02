@@ -76,6 +76,20 @@ podman --version
 podman ps
 ```
 
-## Referências
+## Configurar o code-server
 
-- [Drewgrif](https://github.com/drewgrif/jag_dots/tree/main)
+Criar o arquivo '~/.local/bin/start-code-server' com o conteúdo:
+
+```bash
+#!/bin/bash
+
+nohup code-server > ~/.code-server.log 2>&1 &
+```
+
+Criar o arquivo '~/.local/bin/stop-code-server' com o conteúdo:
+
+```bash
+#!/bin/bash
+
+pkill -f code-server
+```
