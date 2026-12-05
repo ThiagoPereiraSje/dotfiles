@@ -93,3 +93,21 @@ Criar o arquivo '~/.local/bin/stop-code-server' com o conteúdo:
 
 pkill -f code-server
 ```
+
+## Conectar um dispositivo Bluetooth
+
+```bash
+# Entrar no cli
+bluetoothctl
+
+# Procurar o dispositivo
+power on
+agent on
+default-agent
+scan on
+
+# Parear o dispositivo
+pair XX:XX:XX:XX:XX
+connect XX:XX:XX:XX:XX
+trust XX:XX:XX:XX:XX
+```
